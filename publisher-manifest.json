@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "7aeb5b17d9082c4b49cbaffa",
+  "owner": "mgcskb",
+  "repo": "page-fd3547cecb5f7d4938d78074",
+  "title": "AiK",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fd3547cecb5f7d4938d78074",
+      "a": "AiK",
+      "b": "",
+      "entity": "AiK",
+      "brand": "AiK",
+      "separator": "",
+      "path": "index.html",
+      "hash": "5cb4e025bdb8b224d0a74200cfbf47741ee6fb2015aa1de70c8abe5fbf7e87db",
+      "content": {
+        "keyword1": "AiK",
+        "keyword2": "",
+        "primary_entity": "AiK",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "AiK 提供通往边缘网络的方式。专线节点，原生流媒体，企业级路由。短句说明，不卖概念。",
+          "AI_DESCRIPTION": "AiK 提供通往边缘网络的方式。专线节点，原生流媒体，企业级路由。短句说明，不卖概念。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root{--bg:#3b2a1f;--bg2:#2e2017;--card:#463222;--ink:#f3ead9;--ink-dim:#c7b8a0;--mint:#9fe8c4;--mint-deep:#5fbf95;--line:#5c4631;--shadow:0 18px 40px rgba(0,0,0,.28)}\n*{box-sizing:border-box}\nhtml,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:16px/1.7 \"Helvetica Neue\",Arial,\"PingFang SC\",\"Microsoft YaHei\",sans-serif;-webkit-font-smoothing:antialiased}\na{color:var(--mint);text-decoration:none}\na:hover{text-decoration:underline}\nmain{display:block;max-width:820px;margin:0 auto;padding:0 24px}\nh1,h2,h3{font-weight:700;letter-spacing:-.01em;line-height:1.3}\nh1{font-size:clamp(30px,5vw,52px);margin:0 0 20px}\nh2{font-size:clamp(24px,3.4vw,34px);margin:72px 0 18px;color:var(--ink)}\nh3{font-size:20px;margin:0 0 8px;color:var(--mint-deep)}\np{margin:0 0 16px;color:var(--ink-dim)}\n.lead{color:var(--ink)}\n.tag-row{margin:28px 0 56px;display:flex;flex-wrap:wrap;gap:8px}\n.tag{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--ink-dim);transition:.2s}\n.tag:hover{border-color:var(--mint);color:var(--mint);text-decoration:none}\n.card{background:var(--card);border-radius:22px;padding:28px 30px;box-shadow:var(--shadow);margin:0 0 20px}\n.plan-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:6px}\n.plan-price{font-size:26px;color:var(--mint);font-weight:700}\n.plan-annual{font-size:13px;color:var(--ink-dim)}\n.plan-feature{list-style:none;padding:0;margin:14px 0 0}\n.plan-feature li{padding:6px 0 6px 22px;position:relative;color:var(--ink-dim);border-top:1px dashed var(--line)}\n.plan-feature li:first-child{border-top:0}\n.plan-feature li:before{content:\"\";position:absolute;left:0;top:14px;width:10px;height:10px;border-radius:50%;background:var(--mint-deep)}\n.featured{outline:2px solid var(--mint);outline-offset:-2px}\n.badge{display:inline-block;background:var(--mint);color:var(--bg2);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-left:10px;vertical-align:middle}\n.section-intro{color:var(--ink-dim);font-size:15px;margin:-8px 0 24px}\ndetails{background:var(--card);border-radius:18px;padding:18px 24px;margin-bottom:14px;box-shadow:var(--shadow)}\ndetails[open]{background:var(--bg2)}\nsummary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none}\nsummary::-webkit-details-marker{display:none}\nsummary:after{content:\"+\";float:right;color:var(--mint);font-weight:700}\ndetails[open] summary:after{content:\"–\"}\ndetails p{margin:12px 0 0;color:var(--ink-dim)}\n.usage-step{padding:16px 0;border-top:1px solid var(--line)}\n.usage-step:first-of-type{border-top:0}\n.usage-step strong{color:var(--mint);font-size:13px;letter-spacing:.08em;text-transform:uppercase}\n.usage-step p{margin:6px 0 0}\nfooter{border-top:1px solid var(--line);margin:80px 0 0;padding:28px 0;color:var(--ink-dim);font-size:13px;text-align:center}\n.topbar{position:sticky;top:0;z-index:10;background:rgba(46,32,23,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}\n.topbar-inner{max-width:820px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}\n.topbar-brand{font-weight:700;color:var(--ink)}\n.topbar-brand span{color:var(--mint)}\n.topbar-nav{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}\n.topbar-nav a{color:var(--ink-dim)}\n@media(max-width:600px){\n  .card{padding:22px}\n  details{padding:16px 20px}\n}\n</style><div class=\"topbar\">\n  <div class=\"topbar-inner\">\n    <div class=\"topbar-brand\">Ai<span>K</span></div>\n    <nav class=\"topbar-nav\">\n      <a href=\"#usage\">使用</a>\n      <a href=\"#plans\">套餐</a>\n      <a href=\"#faq\">问答</a>\n    </nav>\n  </div>\n</div>\n\n<main>\n\n  <article>\n    <h1>AiK — 通往边缘网络的方式</h1>\n    <p class=\"lead\">\n      这不是又一篇关于极速稳定的故事。这是一条专线，连着你和另一端的网络。\n      从一台设备出发，穿过冗长的骨干路由，最终落在离你最近的中继节点上。\n      中间没有魔法，只有被仔细选择的线路。\n    </p>\n    <p>\n      过去三年，我们只做一件事：把带宽按需分配给真正需要它的人。\n      游戏加速、原生流媒体、企业定制路由——每一条需求背后，都对应一个具体的节点池，一种具体的协议，一份具体的延迟预算。\n    </p>\n    <p>\n      如果你厌倦了模糊的承诺，这里给你一个明确的入口。\n    </p>\n\n    <nav class=\"tag-row\" aria-label=\"页面锚点\">\n      <a class=\"tag\" href=\"#usage\">如何使用</a>\n      <a class=\"tag\" href=\"#plans\">套餐与价格</a>\n      <a class=\"tag\" href=\"#faq\">常见问题</a>\n    </nav>\n  </article>\n\n  <section id=\"usage\">\n    <h2>从订阅到接入</h2>\n    <p class=\"section-intro\">四步，不多不少。每一步都有对应的客户端配置说明。</p>\n\n    <div class=\"usage-step\">\n      <strong>01 选择套餐</strong>\n      <p>按设备数量和流量需求选择。基础版面向个人日常，旗舰版面向流媒体与游戏，团队版面向多人协作与企业路由。</p>\n    </div>\n    <div class=\"usage-step\">\n      <strong>02 获取订阅地址</strong>\n      <p>付款后系统自动生成专属订阅地址。地址与账号绑定，不要公开分享，否则节点池会被重新分配。</p>\n    </div>\n    <div class=\"usage-step\">\n      <strong>03 导入客户端</strong>\n      <p>在客户端中选择订阅导入。客户端会自动拉取节点列表、协议参数和路由规则。建议每隔 24 小时手动更新一次。</p>\n    </div>\n    <div class=\"usage-step\">\n      <strong>04 连接并测试</strong>\n      <p>选择延迟最低的节点连接。首次连接后建议做一次延迟测试，确认实际出口与预期一致。</p>\n    </div>\n  </section>\n\n  <section id=\"plans\">\n    <h2>套餐与价格</h2>\n    <p class=\"section-intro\">三档，按设备数与流量阶梯排列。年付有折扣，不返现。</p>\n\n    <div class=\"card\">\n      <div class=\"plan-head\">\n        <h3>基础版</h3>\n        <div>\n          <span class=\"plan-price\">¥15/月</span>\n          <span class=\"plan-annual\">按年付 ¥150/年</span>\n        </div>\n      </div>\n      <p>面向个人日常浏览与轻度流媒体。</p>\n      <ul class=\"plan-feature\">\n        <li>每月 100GB 流量</li>\n        <li>3 台设备同时在线</li>\n        <li>基础流媒体出口</li>\n        <li>普通线路节点池</li>\n      </ul>\n    </div>\n\n    <div class=\"card featured\">\n      <div class=\"plan-head\">\n        <h3>旗舰版 <span class=\"badge\">推荐</span></h3>\n        <div>\n          <span class=\"plan-price\">¥35/月</span>\n          <span class=\"plan-annual\">按年付 ¥350/年</span>\n        </div>\n      </div>\n      <p>面向原生流媒体、游戏加速与高带宽需求。</p>\n      <ul class=\"plan-feature\">\n        <li>每月 300GB 流量</li>\n        <li>5 台设备同时在线</li>\n        <li>全节点原生流媒体解锁</li>\n        <li>IPLC 专线游戏加速优化</li>\n        <li>7×24 优先工单支持</li>\n      </ul>\n    </div>\n\n    <div class=\"card\">\n      <div class=\"plan-head\">\n        <h3>团队版</h3>\n        <div>\n          <span class=\"plan-price\">¥85/月</span>\n          <span class=\"plan-annual\">按年付 ¥850/年</span>\n        </div>\n      </div>\n      <p>面向多人协作、企业路由与定制出口。</p>\n      <ul class=\"plan-feature\">\n        <li>每月 1000GB 流量</li>\n        <li>20 台设备同时在线</li>\n        <li>VIP 专属高带宽节点</li>\n        <li>企业定制路由</li>\n        <li>专属客户经理服务</li>\n      </ul>\n    </div>\n  </section>\n\n  <section id=\"faq\">\n    <h2>常见问题</h2>\n    <p class=\"section-intro\">简短回答。需要更详细说明，请提交工单。</p>\n\n    <details>\n      <summary>套餐流量用完后会怎样？</summary>\n      <p>流量用完后连接会被暂停，不会产生额外扣费。你可以选择升级套餐或等待次月重置。旗舰版和团队版支持单独购买流量加油包。</p>\n    </details>\n\n    <details>\n      <summary>可以同时连接几台设备？</summary>\n      <p>基础版 3 台，旗舰版 5 台，团队版 20 台。超过上限时，最早连接的设备会被自动下线。同一台设备多协议并行算作一台。</p>\n    </details>\n\n    <details>\n      <summary>支持哪些客户端？</summary>\n      <p>主流平台均可使用：Windows、macOS、Linux、iOS、Android、OpenWrt。订阅地址兼容标准协议，无需专用客户端。具体导入方式见使用说明。</p>\n    </details>\n\n    <details>\n      <summary>年付是否支持退款？</summary>\n      <p>年付订单在首次使用 7 天内支持无理由退款。超过 7 天或流量已使用超过 10GB，不再支持退款。月付订单不支持退款。</p>\n    </details>\n\n    <details>\n      <summary>团队版的企业定制路由具体指什么？</summary>\n      <p>指按出口地区、协议类型、目标应用做的路由策略定制。例如指定某办公流量走固定出口，或限制某些目标地址走中继。具体规则由专属客户经理协助配置。</p>\n    </details>\n\n    <details>\n      <summary>IPLC 专线和普通线路有什么区别？</summary>\n      <p>IPLC 是国际专线，两端直连不经过公网骨干，延迟和稳定性更好。普通线路经过公网骨干路由，受运营商互联质量影响。旗舰版的游戏加速优化基于 IPLC。</p>\n    </details>\n  </section>\n\n</main>\n\n<footer>\n  AiK · 通往边缘网络的方式 · 本页面内容仅供参考，不构成任何服务承诺。\n</footer>",
+          "hash": "8b591b813810591f58a7ca4042896ba8539336eb69e914695d239e7d560d9d8b",
+          "seo": {
+            "title": "AiK — 通往边缘网络的方式",
+            "keywords": "AiK,边缘网络,网络中继,专线节点,IPLC,流媒体,企业路由",
+            "description": "AiK 提供通往边缘网络的方式。专线节点，原生流媒体，企业级路由。短句说明，不卖概念。"
+          },
+          "provider": "grok",
+          "model": "glm-5.3",
+          "design": {
+            "no": "4868",
+            "hero": "5 长文叙事开篇，像专栏文章",
+            "palette": "9 深棕配薄荷",
+            "nav": "3 首屏内嵌锚点标签",
+            "card": "3 大圆角软阴影",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "3 简洁利落的短句",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "cyjdj.cn",
+    "host": "p-2611115d7a.cyjdj.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "ebd236c84033f242b7c96072cd6eaf17b972c49318aaf8cc70967b4ce50cd917",
+    "sitemap.xml": "1439d3fe2b325bf35aa7b66cd8867596ab2ca0a311314334fd79e3a6483c77b3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f7afd8372f20345a5e3b9b13672aeb7bb433357d1a0477bf3061c49fb93a1059",
+    "robots.txt": "5300691c57cccb1db355be4c2038f458d65f8b3e531fa16d5c24801042f57271",
+    "f5d6311c38479b1e3d28e35d3bfacf9b.txt": "8972af23b502d6cf1fd535ed34ef0bd342b428c11f97040954ca2fdc6ddc4cdc"
+  },
+  "revision": "d3cf6fbd5aac3d63775ca294e4f980a5d1163e465c06b832cf8ab887cded3ed2"
+}
